@@ -2,6 +2,7 @@
     "name": "fed/ewma-node-file-editor",
     "type": "ewma-module",
     "description": "ewma node file editor",
+    "version": "0.1.1",
     "authors": [
         {
             "name": "fed",
