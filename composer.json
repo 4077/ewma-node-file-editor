@@ -2,7 +2,7 @@
     "name": "fed/ewma-node-file-editor",
     "type": "ewma-module",
     "description": "ewma node file editor",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "authors": [
         {
             "name": "fed",
@@ -11,6 +11,11 @@
     ],
     "minimum-stability": "stable",
     "require": {
-        "fed/ewma-module-installer-plugin": "~0.0.1"
+        "php": ">=8.5",
+        "fed/css": "*",
+        "fed/ewma": "*",
+        "fed/ewma-dev": "*",
+        "fed/ewma-module-installer-plugin": "~0.0.1",
+        "fed/js-ace": "*"
     }
 }
